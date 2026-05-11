@@ -1,2 +1,3 @@
-# GuionistaTecnicoIA
-Aplicación que transforma cualquier texto literario o narración en un guion técnico utilizando Inteligencia Artificial (IA)
+# Guionista Técnico IA
+
+Aplicación creada con Streamlit y OpenAI para transformar texto literario o PDF en guion técnico audiovisual.
